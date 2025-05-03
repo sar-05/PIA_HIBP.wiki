@@ -16,4 +16,4 @@ Esta información permitirá encontrar cuales correo han sido filtrados, en que 
 
 # Entregables
 ## E1
-- [Cronograma](https://www.canva.com/design/DAGmOxfCfPA/mfQ2tu4Gec-C1BD8LNpOAw/watch?utm_content=DAGmOxfCfPA&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h9d386f7588)
+- [Cronograma](https://www.canva.com/design/DAGlqY7QX9U/GiohCtqzW9IfIQgQf-iLSw/view?utm_content=DAGlqY7QX9U&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h9f79120a5f)
