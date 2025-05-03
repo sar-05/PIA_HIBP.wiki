@@ -13,3 +13,7 @@ Por los factores antes mencionados, creemos que una campaña de concienciación 
 # El Proyecto
 Este proyecto tiene como propósito recopilar correos electrónicos e información contextual de los mismos vía una encuesta en línea utilizando los servicios en la nube de Microsoft. 
 Esta información permitirá encontrar cuales correo han sido filtrados, en que pagina web y que datos fueron filtrados; obteniendo así información valiosa que puede usarse para crear una mejor campaña que impulse a la comunidad tomar mejores medidas para proteger su seguridad y privacidad digital.
+
+# Entregables
+## E1
+- [Cronograma](https://www.canva.com/design/DAGmOxfCfPA/mfQ2tu4Gec-C1BD8LNpOAw/watch?utm_content=DAGmOxfCfPA&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h9d386f7588)
