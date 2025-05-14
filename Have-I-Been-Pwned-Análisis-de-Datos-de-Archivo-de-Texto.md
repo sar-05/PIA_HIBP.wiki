@@ -3,7 +3,7 @@ El script inicia abriendo el archivo hibp_cleaned.txt, el cual contiene los dato
 
 # Validación
 Las validaciones de la información del archivo de texto se hace gracias a dos funciones:
-turn_to_dict hace lo siguiente: validar si la línea tiene el formato Counter({}). extraer las claves (nombre del sitio o tipo de dato) y sus valores (cuentas o frecuencia). convertirlos a tipos apropiados (str → int).
+turn_to_dict hace lo siguiente: validar si la línea tiene el formato Counter({}). extraer las claves (nombre del sitio o tipo de dato) y sus valores (cuentas o frecuencia). convertirlos a tipos apropiados (str a int).
 turn_tu_list_tuples: el cual obtiene la información del archivo de texto y la convierte en una lista de tuplas
 
 # Analisis y preparacion de datos
