@@ -1,0 +1,9 @@
+# Graficas y Estadísticas de Todas las Brechas
+## Grafica de líneas
+La primera gráfica es una gráfica de líneas de cantidad de brechas por año, esta información permite detectar años críticos y cómo se relaciona con el contexto de ese año. Por ejemplo, los años con más brechas fueron 2016 y 2020. Investigando, se encontró que en 2016 hubo un ciberataque masivo hacia grandes empresas y por otro lado en 2020 fue cuando sucedió la pandemia del covid-19 y más gente empezó a usar más el internet.. Después decrece, puede ser por la implementación de más seguridad después del 2020, sin embargo en 2024 vuelve a subir. Por otro lado, antes del 2012 casi no había brechas, probablemente por el menor uso de servicios digitales.
+## Graficas de barras
+Las gráficas de barras de mayor y menor cantidad de brechas nos ayudan a identificar sitios con más vulnerabilidad o más propensas a ser atacadas. Los sitios con más cuentas filtradas sufrieron filtraciones enormes, entre 500 millones y 773 millones. Muchos de estos sitios están hechos específicamente para compilar datos, por eso su volumen. Por otro lado, los 5 sitios con menos cuentas están por debajo de las 4 mil, pero eso no quita el hecho de que representan riesgos.
+## Grafica de pastel
+Los datos más vulnerables en las 878 brechas de HIBP fueron correos y contraseñas, lo cual es lo más peligroso. Las estadísticas de la cantidad de cuentas comprometidas por brecha muestran que hay mucha dispersión entre los datos. La mediana muestra que la mitad de los datos están por debajo del millón. La media es muy alta, gracias a las mega filtraciones.
+## Conclusión
+Para concluir se recomienda cambiar de contraseña seguido, pues se estima que las filtraciones aumenten con el tiempo y existen grandes diferencias en la cantidad datos robados en brechas
